@@ -1,0 +1,35 @@
+/* balancoire */
+/* Balançoire de jardin : portique en bois + assise qui se balance doucement */
+.bal-scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;background:transparent;}
+
+.bal-set{position:absolute;left:56%;bottom:14%;width:130px;height:160px;}
+
+/* ombre douce au sol */
+.bal-ombre{position:absolute;left:6px;right:6px;bottom:-7px;height:12px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(60,90,50,.28),rgba(60,90,50,0) 70%);}
+
+/* portique */
+.bal-poteau{position:absolute;bottom:0;width:8px;height:152px;border-radius:5px 5px 3px 3px;background:linear-gradient(90deg,#d79b5c,#b1743a 70%,#8d5a2b);box-shadow:inset -1px 0 0 rgba(255,255,255,.25);}
+.bal-pg{left:6px;}
+.bal-pd{right:6px;}
+.bal-barre{position:absolute;top:0;left:0;right:0;height:10px;border-radius:6px;background:linear-gradient(180deg,#e0a768,#b8793d 75%,#96602c);box-shadow:0 2px 0 rgba(0,0,0,.08);}
+
+/* suspension : pivote autour de la barre */
+.bal-suspension{position:absolute;left:50%;top:9px;width:60px;height:104px;margin-left:-30px;transform-origin:50% 0;animation:bal-bascule 4.5s ease-in-out infinite alternate;}
+.bal-corde{position:absolute;top:0;width:3px;height:100%;border-radius:2px;background:repeating-linear-gradient(180deg,#f0e6cd 0 3px,#d3c4a3 3px 6px);}
+.bal-cg{left:5px;}
+.bal-cd{right:5px;}
+.bal-assise{position:absolute;left:-4px;right:-4px;bottom:0;height:11px;border-radius:5px;background:linear-gradient(180deg,#ef8f6d,#d9614a 70%,#b64a37);box-shadow:0 2px 3px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.4);}
+
+/* petites touffes d'herbe au pied du portique */
+.bal-touffe{position:absolute;bottom:-2px;width:12px;height:12px;border-radius:50% 50% 40% 40% / 70% 70% 30% 30%;background:#7cc36a;opacity:.9;}
+.bal-t1{left:-4px;transform:rotate(-8deg);}
+.bal-t2{right:-6px;transform:rotate(6deg) scale(.85);}
+
+@keyframes bal-bascule{
+  0%{transform:rotate(-5deg);}
+  100%{transform:rotate(5deg);}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .bal-suspension{animation:none;transform:rotate(-3deg);}
+}
