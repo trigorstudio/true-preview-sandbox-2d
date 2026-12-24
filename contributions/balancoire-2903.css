@@ -1,0 +1,17 @@
+/* balancoire */
+/* Balançoire en bois : portique fixe + siège qui se balance doucement */
+.balancoire{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;background:transparent}
+.bal-scene{position:absolute;left:54%;bottom:12%;width:30%;height:64%}
+.bal-poutre{position:absolute;top:0;left:-4%;right:-4%;height:5%;min-height:6px;border-radius:6px;background:linear-gradient(#d59a5c,#a86a33);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.bal-pied{position:absolute;top:4%;width:5%;min-width:5px;height:96%;border-radius:6px;background:linear-gradient(90deg,#b97a3f,#e0a869 45%,#a86a33);transform-origin:50% 0}
+.bal-pied-g{left:2%;transform:rotate(7deg)}
+.bal-pied-d{right:2%;transform:rotate(-7deg)}
+.bal-balance{position:absolute;top:3%;left:50%;width:46%;height:72%;margin-left:-23%;transform-origin:50% 0;animation:bal-sway 4.6s ease-in-out infinite}
+.bal-corde{position:absolute;top:0;width:2px;height:100%;border-radius:2px;background:linear-gradient(#8a6a45,#c9a878)}
+.bal-corde-g{left:6%}
+.bal-corde-d{right:6%}
+.bal-assise{position:absolute;left:-6%;right:-6%;bottom:0;height:9%;min-height:7px;border-radius:5px;background:linear-gradient(#f0c07a,#c98a4b);box-shadow:0 2px 3px rgba(80,50,20,.35),inset 0 1px 0 rgba(255,255,255,.5)}
+.bal-ombre{position:absolute;left:22%;bottom:-3%;width:56%;height:5%;border-radius:50%;background:radial-gradient(closest-side,rgba(90,70,40,.3),transparent);animation:bal-ombre 4.6s ease-in-out infinite}
+@keyframes bal-sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes bal-ombre{0%,100%{transform:translateX(-10%) scaleX(.92)}50%{transform:translateX(10%) scaleX(1.06)}}
+@media (prefers-reduced-motion:reduce){.bal-balance,.bal-ombre{animation:none}}
