@@ -8,7 +8,6 @@ Bac à sable enfantin 2D, exploratoire, doux et sans violence. Enrichir un jardi
 
 - **PEGI** : 3
 - **Permissivité** : Strict
-- **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : non
 - **Peur / horreur** : non
