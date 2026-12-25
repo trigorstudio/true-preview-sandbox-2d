@@ -1,0 +1,53 @@
+/* petit-chat-caresse */
+/* petit chat à caresser : assis près de la balançoire, il ronronne au survol */
+.chat-scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;background:transparent;}
+
+.chat-zone{position:absolute;left:9%;bottom:12%;width:100px;height:110px;pointer-events:none;}
+
+.chat-ombre{position:absolute;left:6px;right:6px;bottom:-2px;height:10px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(60,90,50,.26),rgba(60,90,50,0) 70%);}
+
+/* corps doux qui respire */
+.chat-corps{position:absolute;left:14px;bottom:6px;width:56px;height:46px;border-radius:48% 48% 42% 42%/56% 56% 44% 44%;background:linear-gradient(160deg,#ffd9a8,#f2b06a 70%,#dd9350);box-shadow:inset -3px -3px 0 rgba(180,110,50,.16);pointer-events:auto;cursor:pointer;transform-origin:50% 100%;animation:chat-respire 3.2s ease-in-out infinite;}
+.chat-corps:hover{animation-duration:1.3s;}
+
+/* queue qui frétille */
+.chat-queue{position:absolute;right:-14px;bottom:12px;width:26px;height:8px;border-radius:8px;background:linear-gradient(90deg,#f2b06a,#dd9350);transform-origin:0 50%;animation:chat-queue 2.6s ease-in-out infinite alternate;}
+
+/* tête */
+.chat-tete{position:absolute;left:10px;top:-18px;width:42px;height:34px;border-radius:50% 50% 46% 46%;background:linear-gradient(160deg,#ffe3bb,#f2b06a);transform-origin:50% 100%;transition:transform .35s ease;}
+.chat-corps:hover .chat-tete{transform:rotate(-6deg);}
+
+.chat-oreille{position:absolute;top:-9px;width:16px;height:16px;background:#f2b06a;clip-path:polygon(50% 0,100% 100%,0 100%);}
+.chat-og{left:2px;}
+.chat-od{right:2px;}
+
+.chat-oeil{position:absolute;top:13px;width:6px;height:7px;border-radius:50%;background:#4a3220;animation:chat-cligne 4.6s infinite;}
+.chat-eg{left:11px;}
+.chat-ed{right:11px;}
+
+.chat-joue{position:absolute;top:21px;width:8px;height:5px;border-radius:50%;background:rgba(240,140,150,.45);}
+.chat-jg{left:4px;}
+.chat-jd{right:4px;}
+
+.chat-nez{position:absolute;top:20px;left:50%;width:6px;height:4px;margin-left:-3px;background:#e88a9a;clip-path:polygon(0 0,100% 0,50% 100%);}
+.chat-bouche{position:absolute;top:25px;left:50%;width:10px;height:6px;margin-left:-5px;border-bottom:2px solid #c98a5a;border-radius:0 0 8px 8px;}
+
+.chat-patte{position:absolute;bottom:-2px;width:16px;height:9px;border-radius:50%;background:#ffe3bb;box-shadow:inset 0 -2px 0 rgba(200,140,80,.25);}
+.chat-p1{left:2px;}
+.chat-p2{right:2px;}
+
+/* câlins qui s'échappent quand on caresse */
+.chat-coeur{position:absolute;left:50%;top:2px;font-size:14px;line-height:1;color:#f08aa0;opacity:0;transform:translate(-50%,4px) scale(.6);pointer-events:none;}
+.chat-c1{left:32%;}
+.chat-c2{left:68%;}
+.chat-corps:hover ~ .chat-coeur{animation:chat-coeur 1.6s ease-out infinite;}
+.chat-corps:hover ~ .chat-c2{animation-delay:.8s;}
+
+.chat-ronron{position:absolute;left:50%;top:-10px;transform:translateX(-50%);font:600 9px/1 system-ui,-apple-system,sans-serif;letter-spacing:.5px;color:#9a7a4a;opacity:0;pointer-events:none;}
+.chat-corps:hover ~ .chat-ronron{animation:chat-ronron 1.8s ease-out infinite;}
+
+@keyframes chat-respire{0%,100%{transform:scaleY(1);}50%{transform:scaleY(1.035);}}
+@keyframes chat-queue{from{transform:rotate(-10deg);}to{transform:rotate(14deg);}}
+@keyframes chat-cligne{0%,92%,100%{transform:scaleY(1);}95%{transform:scaleY(.12);}}
+@keyframes chat-coeur{0%{opacity:0;transform:translate(-50%,4px) scale(.5);}25%{opacity:1;}100%{opacity:0;transform:translate(-50%,-28px) scale(1.05);}}
+@keyframes chat-ronron{0%,100%{opacity:0;}20%,70%{opacity:1;}}
