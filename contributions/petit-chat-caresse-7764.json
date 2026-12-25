@@ -1,0 +1,15 @@
+{
+  "name": "petit-chat-caresse",
+  "createdAt": "2026-12-25T11:34:48.419Z",
+  "cell": {
+    "x": 5,
+    "y": 2
+  },
+  "scope": "cell",
+  "author": "contributeur-web",
+  "note": "un petit chat qu'on peut caresser",
+  "buildsOn": [
+    "balancoire-f928"
+  ],
+  "supersedes": []
+}
