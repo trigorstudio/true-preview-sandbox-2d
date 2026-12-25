@@ -1,0 +1,16 @@
+{
+  "name": "ovni-promeneur",
+  "createdAt": "2026-12-25T13:12:28.938Z",
+  "cell": {
+    "x": 4,
+    "y": 1
+  },
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "un ovni qui se promène sur toute la carte",
+  "buildsOn": [
+    "balancoire-f928",
+    "petit-chat-caresse-7764"
+  ],
+  "supersedes": []
+}
