@@ -17,7 +17,7 @@ Ouvrir http://127.0.0.1:4173. PORT et HOST sont configurables. Ce projet et ses 
 
 Utiliser le **vrai bouton TRUE Protocol** dans la page. Il ouvre le service officiel et cible ce dépôt. L’app GitHub TRUE Protocol doit avoir accès au dépôt dans les installations du propriétaire ; le composant seul ne prouve pas cette autorisation. Lire [true.md](true.md) avant toute contribution. Les modifications partagées sont proposées sur GitHub, pas sauvegardées dans le stockage local des visiteurs.
 
-Ajouter des cases dans data.json (x, y, kind, name, story). Types de dessin existants : tree, house, flower, mushroom, water, path, grass. Une nouvelle illustration doit être légère, locale et cohérente.
+Les illustrations TRUE sont découvertes automatiquement dans `contributions/` : un fichier HTML, un fichier CSS et un fichier JSON de métadonnées du même nom. Elles se superposent au jardin dans des iframes sans scripts ; aucun ajout dans `data.json` n’est nécessaire. Garder le fond transparent et ne pas supposer que le fragment reçoit des clics ou des survols.
 
 Les fonctions de jeu et les presets locaux restent dans le navigateur. Aucune synchronisation multijoueur ni contribution communautaire silencieuse. 
 
@@ -25,10 +25,10 @@ Les fonctions de jeu et les presets locaux restent dans le navigateur. Aucune sy
 
 - index.html, app.js, style.css, base.css, common.js : interface autonome.
 - data.json : contenu communautaire.
-- server.mjs : serveur statique local sans dépendance.
+- server.mjs : serveur local sans dépendance, avec la route `api/data` qui rassemble les contributions à chaque requête.
 - true.md : directives des contributions TRUE.
 
-Le portail recharge le data.json publié sur main avec un cache et un repli local. Son interface embarquée doit être redéployée pour intégrer les modifications de code ou de nouveaux assets ; ce dépôt reste exécutable indépendamment.
+Le serveur charge les fichiers de la révision qu’il exécute. Le jardin sur `/demos/` de TRUE Protocol charge les illustrations depuis la branche par défaut sur GitHub, sans copie manuelle. En cas d’échec du chargement, le jardin de base reste disponible depuis `data.json`.
 
 ## Licence
 
