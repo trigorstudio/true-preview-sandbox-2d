@@ -1,0 +1,32 @@
+.loup-langue-root{position:absolute;inset:0;width:100%;height:100%;background:transparent;pointer-events:none}
+.loup-langue{position:absolute;left:49.5%;top:19%;width:18%;height:22%;transition:transform .35s ease}
+.ll-svg{width:100%;height:100%;display:block;overflow:visible}
+.ll-shadow{fill:rgba(40,35,55,.16)}
+.ll-tail-fur,.ll-torso,.ll-ear{fill:#8f96a8}
+.ll-tail-tip,.ll-belly,.ll-snout{fill:#e8ecf5}
+.ll-paw{fill:#747b8f}
+.ll-skull{fill:#9aa1b3}
+.ll-ear-in{fill:#e8a9b4}
+.ll-nose{fill:#333846}
+.ll-eye{fill:#2c3040}
+.ll-shine{fill:#fff}
+.ll-mouth{fill:none;stroke:#5b6070;stroke-width:1.8;stroke-linecap:round;transition:stroke-width .3s ease}
+.ll-mouth-open{fill:#6b3a44;opacity:0;transition:opacity .25s ease}
+/* langue cachée par défaut, sort au survol */
+.ll-tongue{transform-box:fill-box;transform-origin:50% 0%;opacity:0;transform:scaleY(.1);transition:opacity .2s ease,transform .3s cubic-bezier(.34,1.56,.64,1)}
+.ll-tongue-fill{fill:#f08a9a}
+.ll-tongue-line{fill:none;stroke:#d96b7e;stroke-width:1.2;stroke-linecap:round}
+.ll-body{transform-box:fill-box;transform-origin:50% 100%;animation:ll-breathe 3.2s ease-in-out infinite}
+.ll-tail{transform-box:fill-box;transform-origin:6% 92%;animation:ll-wag 3.2s ease-in-out infinite}
+.ll-head{transform-box:fill-box;transform-origin:50% 95%;animation:ll-nod 4s ease-in-out infinite}
+.ll-ear{transform-box:fill-box;transform-origin:50% 100%;transition:transform .3s ease}
+@keyframes ll-breathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-1px) scaleY(1.025)}}
+@keyframes ll-wag{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}}
+@keyframes ll-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes ll-lick{from{transform:scaleY(.8) rotate(-5deg)}to{transform:scaleY(1.05) rotate(5deg)}}
+.loup-langue-root:hover .loup-langue{transform:translateY(-3px) scale(1.06)}
+.loup-langue-root:hover .ll-tongue{opacity:1;transform:scaleY(1);animation:ll-lick .55s ease-in-out infinite alternate}
+.loup-langue-root:hover .ll-mouth-open{opacity:1}
+.loup-langue-root:hover .ll-mouth{stroke-width:2.2}
+.loup-langue-root:hover .ll-ear{transform:translateY(-1.5px)}
+.loup-langue-root:hover .ll-tail{animation-duration:1.4s}
