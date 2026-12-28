@@ -1,0 +1,31 @@
+.loup-root{position:absolute;inset:0;width:100%;height:100%;background:transparent;pointer-events:none}
+.loup{position:absolute;left:49.5%;top:19%;width:18%;height:22%;transition:transform .35s ease}
+.loup-svg{width:100%;height:100%;display:block;overflow:visible}
+.l-shadow{fill:rgba(40,35,55,.16)}
+.l-tail-fur,.l-torso,.l-ear{fill:#8f96a8}
+.l-tail-tip,.l-belly,.l-snout{fill:#e8ecf5}
+.l-paw{fill:#747b8f}
+.l-skull{fill:#9aa1b3}
+.l-ear-in{fill:#e8a9b4}
+.l-nose{fill:#333846}
+.l-eye{fill:#2c3040}
+.l-shine{fill:#fff}
+.l-mouth{fill:none;stroke:#5b6070;stroke-width:1.8;stroke-linecap:round;transition:stroke-width .3s ease}
+.l-wave{fill:none;stroke:#cdd4e6;stroke-width:2;stroke-linecap:round;opacity:0}
+.l-body{transform-box:fill-box;transform-origin:50% 100%;animation:l-breathe 3.2s ease-in-out infinite}
+.l-tail{transform-box:fill-box;transform-origin:6% 92%;animation:l-wag 3.2s ease-in-out infinite}
+.l-head{transform-box:fill-box;transform-origin:50% 95%;animation:l-nod 4s ease-in-out infinite}
+.l-ear{transform-box:fill-box;transform-origin:50% 100%;transition:transform .3s ease}
+.l-howl{transform-box:fill-box;transform-origin:50% 50%}
+@keyframes l-breathe{0%,100%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-1px) scaleY(1.025)}}
+@keyframes l-wag{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(7deg)}}
+@keyframes l-nod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(3deg)}}
+@keyframes l-wag-fast{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(14deg)}}
+@keyframes l-howl-head{from{transform:rotate(-5deg) translateY(0)}to{transform:rotate(-14deg) translateY(-3px)}}
+@keyframes l-howl-wave{0%{opacity:0;transform:translateX(2px) scale(.7)}25%{opacity:.9}100%{opacity:0;transform:translateX(-10px) scale(1.35)}}
+.loup-root:hover .loup{transform:translateY(-4px) scale(1.06)}
+.loup-root:hover .l-head{animation:l-howl-head .9s ease-in-out infinite alternate}
+.loup-root:hover .l-tail{animation:l-wag-fast .3s ease-in-out infinite}
+.loup-root:hover .l-howl{animation:l-howl-wave .9s ease-out infinite}
+.loup-root:hover .l-mouth{stroke-width:2.6}
+.loup-root:hover .l-ear{transform:rotate(-4deg)}
