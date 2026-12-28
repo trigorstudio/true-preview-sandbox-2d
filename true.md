@@ -21,10 +21,11 @@ Bac à sable enfantin 2D, exploratoire et bienveillant. Enrichir un jardin commu
 - **Images** : non
 - **JavaScript** : non
 - **Réactions au survol** : oui
+- **Réactions au personnage** : oui
 
 ## Priorités primordiales
 
-- Ajouter les illustrations sous contributions/ sous forme de fragments HTML/CSS et de métadonnées JSON, sans modifier data.json. Le fragment est dessiné au-dessus de toute la grille ; garder un fond transparent. Une illustration doit être légère, locale et sans script. Elle est visible dès l’affichage, sans attendre la souris. Elle peut ensuite réagir en CSS quand la souris passe dessus : se cacher, bouger ou changer d’expression.
+- Ajouter les illustrations sous contributions/ sous forme de fragments HTML/CSS et de métadonnées JSON, sans modifier data.json. Le fragment est dessiné au-dessus de toute la grille ; garder un fond transparent. Une illustration doit être légère, locale et sans script. Elle est visible dès l’affichage, sans attendre la souris. Elle peut ensuite réagir en CSS quand la souris passe dessus : se cacher, bouger ou changer d’expression. Elle peut aussi réagir quand le personnage du joueur est sur sa case, par exemple une balançoire qui se balance avec lui dessus : le jardin signale lui-même sa présence, sans JavaScript.
 - Dans la mesure du possible, chaque élément ajouté doit avoir à peu près la taille d’une case. Dimensionner le dessin lui-même en proportion de la grille (environ 17 % de sa largeur et 20 % de sa hauteur pour la grille de 6 × 5), plutôt qu’en pixels fixes. Cette taille ne concerne pas le conteneur transparent qui couvre la grille. Un décor peut s’étendre sur plusieurs cases si sa nature ou la demande le justifie.
 - Projet autonome, HTML/CSS/JS vanilla, sans dépendance npm. Préserver les fonctions jouables et l’accessibilité clavier/mobile.
 - Le bouton officiel « Contribuer avec TRUE Protocol » reste unique et visible ; conserver connect.js depuis https://true-protocol.vercel.app et le dépôt https://github.com/trigorstudio/true-preview-sandbox-2d.

@@ -17,3 +17,5 @@
 .balancoire-root:hover .bal-swing{animation:bal-sway-big .8s ease-in-out infinite alternate}
 @keyframes bal-sway-big{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
 .balancoire-root:hover .bal-shadow{opacity:.6}
+[data-presence] .bal-swing{animation:bal-sway-big 1.1s ease-in-out infinite alternate}
+[data-presence] .bal-shadow{opacity:.6}
