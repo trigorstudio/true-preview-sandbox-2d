@@ -16,6 +16,8 @@ Bac à sable enfantin 2D, exploratoire et bienveillant. Enrichir un jardin commu
 - **Drogues / alcool** : non
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
+- **Langue du créateur** : français
+- **Exemple de suggestion** : agrandir la grille quand elle est pleine
 - **Images** : non
 - **JavaScript** : non
 - **Réactions au survol** : oui
