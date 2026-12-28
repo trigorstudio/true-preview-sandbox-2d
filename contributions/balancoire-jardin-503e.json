@@ -1,0 +1,15 @@
+{
+  "name": "balancoire-jardin",
+  "createdAt": "2026-12-28T22:16:12.518Z",
+  "cell": {
+    "x": 4,
+    "y": 2
+  },
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "balançoire",
+  "buildsOn": [
+    "arbre-a-pommes-c07c"
+  ],
+  "supersedes": []
+}
