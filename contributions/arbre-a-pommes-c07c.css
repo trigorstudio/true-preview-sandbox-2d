@@ -1,0 +1,28 @@
+.arbre-root{position:absolute;inset:0;width:100%;height:100%;background:transparent;pointer-events:none}
+.arbre{position:absolute;left:33.3%;top:40%;width:17%;height:20%;transition:transform .35s ease}
+.arbre-svg{width:100%;height:100%;display:block;overflow:visible}
+.ar-shadow{fill:rgba(40,60,35,.18)}
+.ar-trunk{fill:#8a5a37}
+.ar-branch{fill:none;stroke:#8a5a37;stroke-width:4;stroke-linecap:round}
+.ar-leaf{fill:#4fa34a}
+.ar-leaf-2{fill:#5cb055}
+.ar-leaf-3{fill:#61bd58}
+.ar-leaf-4{fill:#459a42}
+.ar-apple{fill:#e2472f;transform-box:fill-box;transform-origin:50% 0%}
+.ar-bird-body{fill:#f0c14b}
+.ar-bird-head{fill:#f7d46a}
+.ar-bird-beak{fill:#e08a2e}
+.ar-bird-wing{fill:#d9a437}
+.ar-bird-eye{fill:#2f2a1c}
+.ar-canopy{transform-box:fill-box;transform-origin:50% 100%;animation:ar-sway 4s ease-in-out infinite}
+.ar-bird{transform-box:fill-box;transform-origin:50% 100%;animation:ar-birdbob 2.6s ease-in-out infinite}
+@keyframes ar-sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes ar-birdbob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-2px) rotate(3deg)}}
+.arbre-root:hover .arbre{transform:translateY(-2px) scale(1.05)}
+.arbre-root:hover .ar-canopy{animation:ar-shake .5s ease-in-out infinite alternate}
+@keyframes ar-shake{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.arbre-root:hover .ar-apple{animation:ar-apple-drop .6s ease-in-out infinite alternate}
+@keyframes ar-apple-drop{from{transform:translateY(0) scale(1)}to{transform:translateY(2.5px) scale(1.09)}}
+.arbre-root:hover .ar-bird{animation:ar-flap .4s ease-in-out infinite alternate}
+@keyframes ar-flap{from{transform:translateY(-3px) rotate(-8deg)}to{transform:translateY(-7px) rotate(6deg)}}
+.arbre-root:hover .ar-trunk{fill:#7d5030}
