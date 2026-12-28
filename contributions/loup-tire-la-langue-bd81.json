@@ -1,0 +1,17 @@
+{
+  "name": "loup-tire-la-langue",
+  "createdAt": "2026-12-28T22:02:49.030Z",
+  "cell": {
+    "x": 3,
+    "y": 1
+  },
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "le loup tire la langue quand on passe la souris dessus",
+  "buildsOn": [
+    "grand-loup-7612"
+  ],
+  "supersedes": [
+    "grand-loup-7612"
+  ]
+}
