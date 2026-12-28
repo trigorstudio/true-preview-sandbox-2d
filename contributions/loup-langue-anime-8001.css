@@ -1,0 +1,23 @@
+.loup-root{position:absolute;inset:0;width:100%;height:100%;background:transparent;pointer-events:none}
+.loup{position:absolute;left:50%;top:20%;width:17%;height:20%;transition:transform .3s ease}
+.lp-svg{width:100%;height:100%;display:block;overflow:visible}
+.lp-shadow{fill:rgba(50,40,45,.18)}
+.lp-fur{fill:#8d8f9a}
+.lp-fur-light{fill:#b3b6c0}
+.lp-fur-dark{fill:#7a7d88}
+.lp-belly{fill:#ddd6c8}
+.lp-ear-in{fill:#e7a3a3}
+.lp-nose{fill:#2f2a2c}
+.lp-eye{fill:#2f2a2c;transform-box:fill-box;transform-origin:50% 50%;transition:transform .2s ease}
+.lp-body{transform-box:fill-box;transform-origin:50% 100%;animation:lp-bob 3s ease-in-out infinite}
+.lp-tail{transform-box:fill-box;transform-origin:100% 80%;animation:lp-wag 2.2s ease-in-out infinite}
+.lp-head{transform-box:fill-box;transform-origin:50% 100%;animation:lp-head 3s ease-in-out infinite}
+.lp-tongue{fill:#e56b7a;opacity:0;transform-box:fill-box;transform-origin:50% 0%;transform:scaleY(.05);transition:transform .25s ease,opacity .25s ease}
+@keyframes lp-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes lp-wag{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes lp-head{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+.loup-root:hover .loup{transform:translateY(-2px) scale(1.05)}
+.loup-root:hover .lp-tongue{opacity:1;transform:scaleY(1);animation:lp-lick .5s ease-in-out infinite alternate}
+.loup-root:hover .lp-eye{transform:scaleY(.55)}
+.loup-root:hover .lp-tail{animation-duration:.7s}
+@keyframes lp-lick{from{transform:scaleY(1) rotate(-5deg)}to{transform:scaleY(1.1) rotate(5deg)}}
