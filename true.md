@@ -2,14 +2,14 @@
 
 ## Nature du projet
 
-Bac à sable enfantin 2D, exploratoire, doux et sans violence. Enrichir un jardin commun par des objets, des amis et des décors.
+Bac à sable enfantin 2D, exploratoire et bienveillant. Enrichir un jardin commun par des objets, des amis, des créatures et des décors. L’action fantastique de dessin animé est la bienvenue : un dinosaure ou un dragon rigolo peut rugir ou cracher du feu quand on s’approche, sans blesser personne ni faire peur.
 
 ## Public et modération (obligatoire)
 
-- **PEGI** : 3
+- **PEGI** : 7
 - **Permissivité** : Strict
 - **Grossièretés** : non
-- **Violence** : non
+- **Violence** : cartoon
 - **Peur / horreur** : non
 - **Sexualisation** : non
 - **Pornographie** : non
