@@ -1,0 +1,12 @@
+{
+  "name": "arbre-a-pommes",
+  "createdAt": "2026-12-28T22:01:37.670Z",
+  "cell": {
+    "x": 2,
+    "y": 2
+  },
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "un arbre",
+  "supersedes": []
+}
